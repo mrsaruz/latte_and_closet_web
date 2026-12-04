@@ -33,9 +33,4 @@ Durante los 5 años de operación, asumí la responsabilidad técnica completa d
 
 ## Estructura de este Repositorio
 
-Para mantener el repositorio limpio y relevante, **no se incluye el código fuente del núcleo de WordPress ni de plugins de terceros**. Aquí encontrarás únicamente los recursos propios y documentación técnica:
-
-```text
-├── custom-code/          # Snippets de PHP (functions.php) y hojas de estilo CSS propias
-├── assets/               # Capturas de pantalla de la interfaz y arquitectura
-└── README.md             # Documentación y estudio de caso del proyecto
+Para mantener el repositorio limpio y relevante, **no se incluye el código fuente del núcleo de WordPress ni de plugins de terceros**. 
